@@ -15,4 +15,3 @@ call venv\Scripts\activate.bat
 
 REM Run Streamlit app
 streamlit run src\app.py
-
